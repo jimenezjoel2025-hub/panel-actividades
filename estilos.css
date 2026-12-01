@@ -120,3 +120,6 @@ footer {
         transition: none;
     }
 }
+.tarea-completada .titulo-tarea {
+    text-decoration: line-through;
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "titulo": "Comprar café",
+    "prioridad": "alta",
+    "estado": "pendiente"
+  },
+  {
+    "titulo": "Preparar el informe",
+    "prioridad": "media",
+    "estado": "pendiente"
+  }
+]
